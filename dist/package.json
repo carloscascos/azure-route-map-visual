@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.1756794863",
+		"author": {"name":"Route Map Developer","email":"routemap@example.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/routeMapB456E2CC41485D51BD023C5ED9D6D9FD.pbiviz.json"
+			}
+		],
+		"visual": {"name":"routeMap","displayName":"Route Map Visual","guid":"routeMapB456E2CC41485D51BD023C5ED9D6D9FD","visualClassName":"Visual","version":"1.0.0.1756794863","description":"Custom Power BI visual for rendering geographic routes with directional indicators","supportUrl":"https://github.com/Microsoft/PowerBI-visuals-tools","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
